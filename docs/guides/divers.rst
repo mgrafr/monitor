@@ -594,6 +594,13 @@ Exemple : :darkblue:`binary_sensor.pir_salon` --> :green:`pir_salon`
    curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash - && \
    sudo apt install -y nodejs
 
+.. admonition:: [ ::] :80 échoué (98 : Adresse déjà utilisée)
+
+   .. code-block::
+
+      apachectl stop
+      systemctl start nginx
+
 18.9.5 Commandes Docker
 =======================
 **Build des images**
